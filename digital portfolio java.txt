@@ -1,0 +1,25 @@
+// Program: Interactive Digital Portfolio Website (Java Console Version)
+import java.util.Scanner;
+
+public class Portfolio {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("=== Interactive Digital Portfolio ===");
+        System.out.println("1. Project 1 - Responsive Website");
+        System.out.println("2. Project 2 - JavaScript App");
+        System.out.print("Choose a project (1 or 2): ");
+
+        int choice = sc.nextInt();
+
+        if (choice == 1) {
+            System.out.println("Project 1: Responsive Website built with HTML & CSS.");
+        } else if (choice == 2) {
+            System.out.println("Project 2: Interactive JavaScript application.");
+        } else {
+            System.out.println("Invalid choice. Please restart.");
+        }
+
+        sc.close();
+    }
+}
